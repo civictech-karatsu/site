@@ -1,0 +1,7 @@
+# civictech-karatsu.org 全体の robots.txt。
+# 検索エンジンはドメイン直下のこのファイルしか読まないため、
+# /mirai-gikai など各アプリのサイトマップもここに書く。
+User-agent: *
+Allow: /
+
+Sitemap: https://civictech-karatsu.org/mirai-gikai/sitemap.xml
