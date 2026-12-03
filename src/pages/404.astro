@@ -1,0 +1,43 @@
+---
+// Cloudflare Pages は 404.html が無いと、存在しない URL にもトップページを 200 で返す。
+// 検索エンジンが robots.txt やサイトマップをトップページと取り違えないよう、404 を返すためのページ。
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="ページが見つかりません">
+  <section class="not-found">
+    <div class="container">
+      <p class="eyebrow">404</p>
+      <h1>ページが見つかりません</h1>
+      <p class="lead">お探しのページは移動または削除された可能性があります。</p>
+      <a class="btn" href="/">トップへ戻る</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .not-found {
+    padding-block: clamp(3rem, 10vw, 7rem);
+    min-height: 50vh;
+  }
+  .eyebrow {
+    margin: 0 0 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.32em;
+    color: var(--brand);
+  }
+  .lead {
+    color: var(--ink-soft);
+  }
+  .btn {
+    display: inline-block;
+    margin-top: 1.25rem;
+    padding: 0.75rem 1.6rem;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--accent);
+    color: #3a2a06;
+  }
+</style>
